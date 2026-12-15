@@ -32,9 +32,18 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# local order database (customer data — never commit)
+/data/
 
 # vercel
 .vercel
+
+# cloudflare / opennext
+.open-next
+.wrangler
+.dev.vars*
 
 # typescript
 *.tsbuildinfo
